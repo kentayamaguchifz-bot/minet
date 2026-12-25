@@ -1,0 +1,15 @@
+﻿site,room,ip,hostname,role,conn_type,parent,memo,vlan
+Site-A,ServerRoom-1,192.0.2.1,core-rt-a01,ROUTER,trunk,,Core Gateway A,VLAN 10
+Site-A,ServerRoom-1,192.0.2.2,core-sw-a01,L3_SW,trunk,core-rt-a01,Distribution Switch A,VLAN 10
+Site-A,Floor-1,192.0.2.11,acc-sw-a11,L2_SW,access,core-sw-a01,Floor 1 Access,VLAN 20
+Site-A,Floor-1,192.0.2.12,acc-sw-a12,L2_SW,access,core-sw-a01,Floor 1 Access,VLAN 20
+Site-A,Floor-2,192.0.2.21,acc-sw-a21,L2_SW,access,core-sw-a01,Floor 2 Access,VLAN 30
+Site-A,Floor-2,192.0.2.22,ap-ctrl-a01,AP,access,acc-sw-a21,Wireless Controller,VLAN 30
+Site-B,ServerRoom-1,198.51.100.1,core-rt-b01,ROUTER,trunk,,Core Gateway B,VLAN 10
+Site-B,ServerRoom-1,198.51.100.2,core-sw-b01,L3_SW,trunk,core-rt-b01,Distribution Switch B,VLAN 10
+Site-B,Floor-1,198.51.100.11,acc-sw-b11,L2_SW,access,core-sw-b01,Line A Switch,VLAN 40
+Site-B,Floor-1,198.51.100.12,acc-sw-b12,L2_SW,access,core-sw-b01,Line B Switch,VLAN 40
+Site-B,Floor-2,198.51.100.21,fw-edge-b01,FIREWALL,trunk,core-rt-b01,Perimeter Firewall,VLAN 99
+Site-C,ServerRoom-1,203.0.113.1,core-rt-c01,ROUTER,trunk,,Branch Gateway C,VLAN 10
+Site-C,Floor-1,203.0.113.11,acc-sw-c11,L2_SW,access,core-rt-c01,Branch Access,VLAN 50
+Site-C,Floor-1,203.0.113.12,nas-bk-c01,SERVER,access,acc-sw-c11,Local Backup Node,VLAN 50
