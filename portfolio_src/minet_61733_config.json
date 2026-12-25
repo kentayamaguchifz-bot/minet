@@ -1,0 +1,30 @@
+{
+  "version": "7.2.33",
+  "auto_monitor_on_startup": false,
+  "auto_export_48h_enabled": true,
+  "auto_export_48h_dir": "C:\\vlan_tool\\dist\\logs\\speed_48h",
+  "last_48h_export_ts": 1798157262.5337756,
+  "ping_ip_history": [],
+  "tv_col_orders": {
+    "vlan_segments": [
+      "site",
+      "vlan_id",
+      "prefix",
+      "vlan_name",
+      "desc"
+    ],
+    "device_list": [
+      "chk",
+      "vis",
+      "area",
+      "area2",
+      "ip",
+      "label",
+      "role",
+      "dtype",
+      "parent",
+      "memo",
+      "vlan"
+    ]
+  }
+}

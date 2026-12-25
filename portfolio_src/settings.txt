@@ -1,0 +1,12 @@
+﻿BG	#0F172A		1	1	1	280.0	125.0	1	1
+AREA	EDP室 / コア	EDP,CORE	#271E30	#AF7AC5	0	1776.8	1134.0	2072.8	1310.0
+BTN	refresh	今すぐ更新	1	F5
+BTN	running	監視中 (停止)	1	F6
+BTN	view	表示: マップ	1	F2
+BTN	route_anim	ルート通信アニメ	1	F3
+BTN	speed_graph	速度グラフ	1	F8
+BTN	ping_tool	Pingツール	1	F9
+BTN	dev_list	機器一覧	1	F10
+BTN	help_cfg	設定＆HELP	1	F1
+NODE	CORE_PC	THIS PC (CORE)	10.226.16.132	MPSDR12233		LOCAL	VLAN 00		ローカル通信管理端末	1924.8	1232.0	CORE_PC	0									
+NODE	WWW_CLOUD	WWW / WAN クラウド	WAN	Internet / WAN		WAN	WAN		拠点間WAN・外部クラウド網	2200.0	1500.0	WWW	0									
